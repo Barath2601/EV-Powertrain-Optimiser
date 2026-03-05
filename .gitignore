@@ -205,3 +205,41 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Results
+results/*.png
+results/*.csv
+
+# Data
+data/*.csv
+data/*.mat
+
+# OS - Windows specific
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# OS - Mac (if collaborating)
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
